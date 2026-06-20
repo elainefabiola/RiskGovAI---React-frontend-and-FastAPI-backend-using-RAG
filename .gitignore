@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.venv_*/
+*.db
+riskgov.db
+
+# Env — todas as variantes, exceto exemplos
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# ChromaDB (índice gerado — recriar via ingest_documents.py)
+chroma_db/
+backend/chroma_db/
+
+# Logs
+logs/
+backend/logs/
+*.log
+
+# Python test/cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+
+# Editor locks (LibreOffice)
+.~lock.*
+**/.~lock.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML/model cache (baixados localmente)
+.cache/
+models/
+
+# Arquivos temporários locais
+*.tmp
+*.bak
+*.swp
+
+# Chaves, certificados e credenciais
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+known_hosts
+*.credentials.json
+secrets/

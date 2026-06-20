@@ -1,0 +1,10 @@
+{
+  "examples": [
+    {
+      "id": "ex-01",
+      "query": "Compare automated decision-making requirements between Brazil and Chile.",
+      "relatedDocuments": ["LGPD", "Ley 21.719"],
+      "documentIds": ["lgpd", "ley21719"]
+    }
+  ]
+}
