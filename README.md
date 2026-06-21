@@ -5,6 +5,25 @@ A platform for AI research and governance for querying and comparing data protec
 The project combines a React frontend with a FastAPI backend using RAG (Retrieval-Augmented Generation), the **Gemma 3 4B** model via Ollama, and safety guardrails to deliver responses grounded in official regulatory documents.
 
 ---
+## Abstract
+
+This work presents RiskGovAI, a platform developed during the Global South AI Safety Hackathon to support Artificial Intelligence governance and the consultation of data protection legislation in Latin America.
+
+The solution aims to automate regulatory research, reduce interpretation errors, and facilitate access to normative information.
+
+The architecture utilizes the Gemma 3 4B language model integrated with the Retrieval-Augmented Generation (RAG) technique, allowing for contextualized queries based on official documents.
+
+For information storage and retrieval, ChromaDB was employed — a vector database responsible for indexing and retrieving relevant excerpts from the analyzed regulations.
+
+The knowledge base brings together Brazil's General Data Protection Law (LGPD), Chile's Law 21.719, Colombia's Law 1581, and Mexico's Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP).
+
+Beyond handling queries, the platform allows for the comparison of requirements across different jurisdictions, identifying regulatory similarities and differences.
+
+To increase response reliability and reduce hallucinations, supervision mechanisms known as Guardrails were implemented, ensuring greater alignment with the source materials used.
+
+The results demonstrate that the combination of LLMs, RAG, ChromaDB, and Guardrails can expand access to regulatory knowledge and support responsible AI governance practices, contributing to safety and reliability goals.
+
+---
 
 ## Features
 
